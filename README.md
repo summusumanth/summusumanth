@@ -1,6 +1,6 @@
 # Hi, I'm Sumanth Mandavalli 👋
 
-🤖 AI/ML Engineer with 2+ years of experience building computer vision and NLP systems in production.
+🤖 AI Software Engineer with 2+ years of experience designing and deploying AI, Generative AI, AI Agents, LLMs, NLP, and Computer Vision solutions in production.
 
 ## 🚀 About Me
 
