@@ -13,9 +13,9 @@
 
 - 📧 Email: sumanthmandavalli608@gmail.com
 - 💼 LinkedIn: [linkedin.com/in/sumanth-mandavalli](https://www.linkedin.com/in/sumanth-mandavalli-b346ba23b/)
+- 🌐 Portfolio: [sumanthmandavalli.vercel.app](https://sumanthmandavalli.vercel.app)
 - 🤗 Hugging Face: [huggingface.co/sumanthmandavalli](https://huggingface.co/sumanthmandavalli)
 - 📊 Kaggle: [kaggle.com/mandavallisummu](https://www.kaggle.com/mandavallisummu)
-
 ## 🧰 Skills
 
 Python, PyTorch, OpenCV, LangChain, LangGraph, FastAPI, Flask, PostgreSQL, MySQL, Docker, AWS, GCP, Git
