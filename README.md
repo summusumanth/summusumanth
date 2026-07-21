@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Sumanth Mandavalli 👋
 
-<!--
-**summusumanth/summusumanth** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 AI/ML Engineer with 2+ years of experience building computer vision and NLP systems in production.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💼 Working as an AI Software Engineer at Infyz Solutions
+- 🧠 Experience with LLMs, RAG, Agentic AI, Multi-Agent Orchestration, and Voice AI (STT/TTS/VAD)
+- 🛠️ Tools: LangChain, LangGraph, DeepAgents, Pipecat, Anthropic Agent SDK
+- 🎓 Pursuing Executive M.Sc. in Data Science at Vellore Institute of Technology
+
+## 📫 Contact
+
+- 📧 Email: sumanthmandavalli608@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/sumanth-mandavalli](https://www.linkedin.com/in/sumanth-mandavalli-b346ba23b/)
+- 🤗 Hugging Face: [huggingface.co/sumanthmandavalli](https://huggingface.co/sumanthmandavalli)
+- 📊 Kaggle: [kaggle.com/mandavallisummu](https://www.kaggle.com/mandavallisummu)
+
+## 🧰 Skills
+
+Python, PyTorch, OpenCV, LangChain, LangGraph, FastAPI, Flask, PostgreSQL, MySQL, Docker, AWS, GCP, Git
+
+## 📂 Projects
+
+- 🏗️ **AI-Powered Smart Yard Allocation System** — Multi-agent system for automating port yard planning (Python, Autogen, OpenAI, AWS)
+- 🖼️ **Multi-Modal RAG System** — RAG pipeline handling image, video, audio, and text inputs (Python, Vision Models, Vector DB)
+- 📦 **Container Number Detection & OCR** — Computer vision pipeline for automated container ID extraction at port gates
+- 🎙️ **Voice-Enabled Booking Agent** — Voice-and-chat agent for automated truck appointment booking
